@@ -149,8 +149,71 @@ h3 {
 }
 
 .site-nav a:hover,
+.dropdown-toggle:hover,
 .footer-links a:hover {
   color: var(--color-ink);
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dropdown-toggle span {
+  font-size: 0.78rem;
+  transition: transform 180ms ease;
+}
+
+.nav-dropdown.is-open .dropdown-toggle span {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 0.85rem);
+  left: 50%;
+  z-index: 25;
+  display: grid;
+  min-width: 13rem;
+  padding: 0.55rem;
+  background: rgba(255, 252, 246, 0.98);
+  border: 1px solid rgba(22, 20, 17, 0.1);
+  border-radius: 18px;
+  box-shadow: var(--shadow-card);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -0.35rem);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.nav-dropdown.is-open .dropdown-menu,
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+
+.dropdown-menu a {
+  padding: 0.65rem 0.8rem;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+
+.dropdown-menu a:hover {
+  background: rgba(200, 169, 106, 0.14);
 }
 
 .nav-cta {
@@ -528,6 +591,122 @@ h3 {
   font-weight: 800;
 }
 
+.black-ink-page {
+  background:
+    radial-gradient(circle at 8% 12%, rgba(200, 169, 106, 0.2), transparent 24rem),
+    radial-gradient(circle at 88% 18%, rgba(22, 20, 17, 0.08), transparent 18rem),
+    linear-gradient(135deg, #fffaf0 0%, #f8eddc 54%, #efe0c7 100%);
+}
+
+.black-ink-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.82fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+  min-height: calc(100vh - 5rem);
+}
+
+.black-ink-copy {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.script-note,
+.ink-signature {
+  font-family: var(--font-heading);
+  font-style: italic;
+  letter-spacing: -0.04em;
+}
+
+.script-note {
+  color: #6c5530;
+  font-size: clamp(1.55rem, 4vw, 3rem);
+}
+
+.book-stack {
+  position: relative;
+  display: grid;
+  align-content: center;
+  min-height: 36rem;
+  padding: 2rem;
+  overflow: hidden;
+  background:
+    linear-gradient(145deg, rgba(255, 252, 246, 0.74), rgba(238, 222, 193, 0.82)),
+    repeating-linear-gradient(90deg, rgba(22, 20, 17, 0.05) 0 1px, transparent 1px 5rem);
+  border: 1px solid rgba(104, 78, 36, 0.22);
+  border-radius: var(--radius-large);
+  box-shadow: var(--shadow-soft);
+}
+
+.book-cover {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.55rem;
+  width: min(18rem, 80%);
+  min-height: 18rem;
+  padding: 1.35rem;
+  color: var(--color-ivory);
+  background: linear-gradient(150deg, #11100e, #2a241d 62%, #6c5530);
+  border: 1px solid rgba(226, 207, 162, 0.38);
+  border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(22, 20, 17, 0.24);
+}
+
+.book-cover span {
+  color: var(--color-soft-gold);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.book-cover strong {
+  align-self: end;
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  line-height: 0.95;
+}
+
+.cover-two {
+  justify-self: end;
+  margin-top: -9rem;
+  transform: rotate(6deg);
+}
+
+.ink-signature {
+  position: absolute;
+  right: 1.8rem;
+  bottom: 1.2rem;
+  color: rgba(22, 20, 17, 0.18);
+  font-size: clamp(3.2rem, 8vw, 6rem);
+}
+
+.gold-vein {
+  position: absolute;
+  width: 1px;
+  height: 120%;
+  background: linear-gradient(180deg, transparent, rgba(200, 169, 106, 0.95), transparent);
+  transform-origin: center;
+}
+
+.vein-one {
+  top: -8%;
+  left: 28%;
+  transform: rotate(28deg);
+}
+
+.vein-two {
+  right: 22%;
+  bottom: -12%;
+  transform: rotate(-34deg);
+}
+
+.ink-card {
+  background: rgba(255, 252, 246, 0.74);
+  border-color: rgba(104, 78, 36, 0.16);
+}
+
 .site-footer {
   display: grid;
   grid-template-columns: 1.2fr 0.7fr 0.7fr;
@@ -567,14 +746,48 @@ h3 {
     display: grid;
   }
 
+  .nav-dropdown {
+    display: grid;
+    gap: 0.4rem;
+  }
+
+  .dropdown-toggle {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .dropdown-menu {
+    position: static;
+    display: none;
+    min-width: 0;
+    padding: 0.45rem;
+    background: rgba(200, 169, 106, 0.1);
+    box-shadow: none;
+    opacity: 1;
+    pointer-events: auto;
+    transform: none;
+  }
+
+  .nav-dropdown.is-open .dropdown-menu {
+    display: grid;
+    transform: none;
+  }
+
+  .nav-dropdown:hover .dropdown-menu,
+  .nav-dropdown:focus-within .dropdown-menu {
+    transform: none;
+  }
+
   .hero,
+  .black-ink-hero,
   .about,
   .contact,
   .split-heading {
     grid-template-columns: 1fr;
   }
 
-  .hero {
+  .hero,
+  .black-ink-hero {
     min-height: auto;
   }
 
@@ -615,6 +828,7 @@ h3 {
   }
 
   .hero-panel,
+  .book-stack,
   .about-image {
     min-height: 24rem;
     border-radius: 24px;
