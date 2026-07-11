@@ -5,32 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Looped Creative Studio creates cinematic websites, luxury brand worlds, and digital experiences for culture-shaping founders."
+      content="Luxury creative studio for strategy, design, websites, branding, marketing, AI integration, automation, and business systems."
     />
-    <title>Looped Creative Studio | Luxury Digital Brand Worlds</title>
+    <meta name="theme-color" content="#0B0B0B" />
+    <title>
+      Looped Creative Studio | Strategy, Design & Digital Experiences
+    </title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
-  <body>
-    <div class="loader" aria-label="Loading Looped Creative Studio">
+  <body class="theme-looped">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="loader" aria-label="Loading">
       <div class="loader__mark">LC</div>
       <div class="loader__line"><span></span></div>
     </div>
-
-    <div class="cursor-glow" aria-hidden="true"></div>
-
+    <div class="page-transition" aria-hidden="true"></div>
     <header class="site-header" data-header>
-      <a class="brand" href="#hero" aria-label="Looped Creative Studio home">
-        <span class="brand__seal">LC</span>
-        <span class="brand__text">Looped Creative</span>
-      </a>
-
-      <button
+      <a class="brand" href="index.html"
+        ><span class="brand__seal">LC</span
+        ><span class="brand__text">Looped Creative</span></a
+      ><button
         class="nav-toggle"
         type="button"
         aria-label="Open navigation"
@@ -38,271 +38,313 @@
       >
         <span></span><span></span>
       </button>
-
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#worlds">Brand Worlds</a>
-        <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#process">Process</a>
-        <a class="nav-cta" href="#contact">Begin</a>
+        <a href="index.html#hero">Home</a><a href="index.html#about">About</a
+        ><a href="index.html#services">Services</a
+        ><a href="index.html#work">Work</a
+        ><a href="black-ink.html">Black Ink</a>
+        <div class="dropdown">
+          <button class="dropdown__button" type="button">Brand Worlds</button>
+          <div class="dropdown__menu">
+            <a href="black-ink.html">Black Ink Solutions</a
+            ><a href="broken-memoirs.html">Broken Memoirs</a
+            ><a href="velvet-wreckage.html">Velvet Wreckage</a
+            ><a href="looped-boutique.html">Looped Boutique</a>
+          </div>
+        </div>
+        <a href="looped-boutique.html#shop">Shop</a
+        ><a class="nav-cta" href="index.html#contact">Contact</a>
       </nav>
     </header>
-
-    <main>
+    <main id="main">
       <section class="hero" id="hero">
-        <div class="hero__backdrop" aria-hidden="true"></div>
-        <div class="hero__content reveal">
-          <p class="eyebrow">
-            Luxury websites · Brand ecosystems · Digital desire
+        <div class="vein-field"></div>
+        <div class="reveal">
+          <p class="eyebrow">STRATEGY • DESIGN • DIGITAL EXPERIENCES</p>
+          <h1 class="display">Your business was never meant to blend in.</h1>
+          <p class="lead">
+            Looped Creative Studio brings strategy, design, words, technology,
+            and systems together to create brands and digital experiences people
+            remember.
           </p>
-          <h1>
-            Cinematic brand worlds for founders who refuse to look ordinary.
-          </h1>
-          <p class="hero__lead">
-            Looped Creative Studio designs premium web experiences, identities,
-            and content systems that make modern brands feel inevitable,
-            immersive, and unforgettable.
-          </p>
-          <div class="hero__actions">
-            <a class="button button--gold magnetic" href="#contact"
-              >Start a Project</a
-            >
-            <a class="button button--glass magnetic" href="#worlds"
-              >Explore Worlds</a
-            >
+          <div class="actions">
+            <a class="button button--gold" href="#contact">Start a Project</a
+            ><a class="button button--ghost" href="#work">Explore Our Work</a>
           </div>
         </div>
-        <aside class="hero__card glass reveal" data-tilt>
-          <span class="card-kicker">Signature System</span>
-          <h2>
-            Strategy, visual language, web presence, and launch assets—composed
-            as one living world.
-          </h2>
-          <div class="hero__metrics">
-            <span><strong>01</strong> Direction</span>
-            <span><strong>02</strong> Design</span>
-            <span><strong>03</strong> Launch</span>
-          </div>
-        </aside>
-        <a class="scroll-cue" href="#about" aria-label="Scroll to about"
-          ><span></span>Scroll</a
+        <div
+          class="hero__media marble parallax"
+          role="img"
+          aria-label="Editorial desk-inspired brand studio composition with champagne-gold vein details"
         >
+          <div class="vein-field"></div>
+        </div>
       </section>
-
-      <section class="section about" id="about">
-        <div class="section__intro reveal">
-          <p class="eyebrow">About the studio</p>
-          <h2>
-            Designed with restraint. Built with obsession. Delivered with
-            atmosphere.
+      <section class="section" id="about">
+        <div class="statement reveal">
+          <p class="eyebrow">Brand positioning</p>
+          <h2 class="section-title">
+            A strategic design studio for brands that need beauty, clarity, and
+            operational momentum.
           </h2>
-        </div>
-        <div class="about__grid">
-          <div class="about__image reveal" data-tilt><span>LOOPED</span></div>
-          <div class="about__copy reveal">
-            <p>
-              We create digital foundations for brands that need more than
-              decoration. Every layout, interaction, line of copy, and motion
-              cue is engineered to signal clarity, taste, and commercial
-              confidence.
-            </p>
-            <p>
-              Our work blends editorial luxury, intuitive front-end craft, and
-              immersive storytelling—so your audience does not simply visit your
-              website. They enter your world.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section worlds" id="worlds">
-        <div class="section__intro section__intro--split reveal">
-          <div>
-            <p class="eyebrow">Featured Brand Worlds</p>
-            <h2>Four universes. One elevated creative system.</h2>
-          </div>
-          <p>
-            Each card is a luxury image placeholder with a distinct atmosphere,
-            ready for photography, campaign art, or generated brand visuals.
+          <p class="lead">
+            We shape identity, websites, campaigns, content systems, and
+            automation foundations so every touchpoint feels intentional and
+            unmistakably connected.
           </p>
         </div>
-        <div class="world-grid">
-          <article class="world-card reveal" data-tilt>
-            <div class="world-card__image boutique"></div>
-            <span>Commerce</span>
-            <h3>Looped Boutique</h3>
-            <p>Curated objects, digital goods, and intimate lifestyle drops.</p>
-          </article>
-          <article class="world-card reveal" data-tilt>
-            <div class="world-card__image velvet"></div>
-            <span>Style</span>
-            <h3>Velvet Wreckage</h3>
-            <p>
-              Beautiful tension, editorial rebellion, and decadent visual
-              culture.
-            </p>
-          </article>
-          <article class="world-card reveal" data-tilt>
-            <div class="world-card__image memoirs"></div>
-            <span>Publishing</span>
-            <h3>Broken Memoirs</h3>
-            <p>
-              Personal mythology, literary fragments, and healing narratives.
-            </p>
-          </article>
-          <article class="world-card reveal" data-tilt>
-            <div class="world-card__image ink"></div>
-            <span>Business</span>
-            <h3>Black Ink Solutions</h3>
-            <p>
-              Sharp systems, premium operations, and intelligent brand
-              infrastructure.
-            </p>
-          </article>
-        </div>
       </section>
-
-      <section class="section services" id="services">
+      <section class="section" id="services">
         <div class="section__intro reveal">
           <p class="eyebrow">Services</p>
-          <h2>
-            Everything required to make a brand feel expensive, coherent, and
-            alive.
+          <h2 class="section-title">
+            Premium creative work with business infrastructure underneath.
           </h2>
         </div>
-        <div class="service-list">
-          <article class="service reveal">
-            <span>01</span>
-            <h3>Luxury Web Design</h3>
+        <div>
+          <article class="service-panel reveal">
+            <div class="icon">01</div>
+            <h3>Website Design & Development</h3>
             <p>
-              Responsive websites with cinematic pacing, conversion
-              architecture, and art-directed interfaces.
+              Conversion-aware, responsive web experiences with cinematic
+              pacing, semantic code, refined motion, and scalable page systems.
             </p>
           </article>
-          <article class="service reveal">
-            <span>02</span>
-            <h3>Brand Identity Systems</h3>
+          <article class="service-panel reveal">
+            <div class="icon">02</div>
+            <h3>Branding & Visual Identity</h3>
             <p>
-              Logos, palettes, typography, image direction, and rules that scale
-              across every touchpoint.
+              Logos, palettes, typography, voice, art direction, and design
+              rules that create recognition across every brand moment.
             </p>
           </article>
-          <article class="service reveal">
-            <span>03</span>
-            <h3>Content & Campaign Worlds</h3>
+          <article class="service-panel reveal">
+            <div class="icon">03</div>
+            <h3>Graphic Design</h3>
             <p>
-              Launch concepts, editorial systems, and premium social assets
-              built around a clear point of view.
+              Editorial layouts, launch graphics, digital assets, print-ready
+              collateral, and campaign visuals with a luxury finish.
             </p>
           </article>
-          <article class="service reveal">
-            <span>04</span>
-            <h3>Digital Product Design</h3>
+          <article class="service-panel reveal">
+            <div class="icon">04</div>
+            <h3>SEO & Digital Strategy</h3>
             <p>
-              Elegant templates, resources, and experience design for founders
-              turning expertise into offers.
+              Search-informed site architecture, positioning, metadata, content
+              planning, and strategic visibility foundations.
+            </p>
+          </article>
+          <article class="service-panel reveal">
+            <div class="icon">05</div>
+            <h3>Social Media & Content</h3>
+            <p>
+              High-impact social design systems, content direction, branded
+              templates, launch storylines, and platform-ready creative.
+            </p>
+          </article>
+          <article class="service-panel reveal">
+            <div class="icon">06</div>
+            <h3>AI, Automation & Business Systems</h3>
+            <p>
+              Practical AI workflows, automations, intake systems, content
+              operations, and business tools that reduce friction.
             </p>
           </article>
         </div>
       </section>
-
-      <section class="section portfolio" id="portfolio">
+      <section class="section" id="work">
         <div class="section__intro reveal">
-          <p class="eyebrow">Portfolio</p>
-          <h2>
-            Selected visual directions for the next era of Looped Creative.
+          <p class="eyebrow">Featured work</p>
+          <h2 class="section-title">
+            Brand worlds designed to feel distinct, but connected.
           </h2>
         </div>
-        <div class="portfolio-grid">
-          <article class="project reveal">
-            <div class="project__visual one"></div>
-            <p>Editorial Web Presence</p>
-            <h3>Founder Atelier</h3>
+        <div class="grid grid--four">
+          <article class="card reveal">
+            <div class="image-card marble"><div class="vein-field"></div></div>
+            <span class="tag">Publishing</span>
+            <h3>Black Ink Solutions</h3>
+            <p>
+              A luxury publishing house for books, journals, workbooks, and
+              special collections.
+            </p>
           </article>
-          <article class="project reveal">
-            <div class="project__visual two"></div>
-            <p>Identity & Campaign</p>
-            <h3>Midnight Commerce</h3>
+          <article class="card reveal">
+            <div class="image-card paper"><div class="vein-field"></div></div>
+            <span class="tag">Memoir</span>
+            <h3>Broken Memoirs</h3>
+            <p>
+              Reflective editorial collections built around memory, messages,
+              rain, paper, and repair.
+            </p>
           </article>
-          <article class="project reveal">
-            <div class="project__visual three"></div>
-            <p>Systems Design</p>
-            <h3>Private Client Portal</h3>
+          <article class="card reveal">
+            <div class="image-card velvet"><div class="vein-field"></div></div>
+            <span class="tag">Literary</span>
+            <h3>Velvet Wreckage</h3>
+            <p>
+              Burgundy, candlelit, resilient collections with a sensual literary
+              atmosphere.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="image-card boutique">
+              <div class="vein-field"></div>
+            </div>
+            <span class="tag">Retail</span>
+            <h3>Looped Boutique</h3>
+            <p>
+              A fashion-led lifestyle destination for apparel, books,
+              accessories, and gifts.
+            </p>
           </article>
         </div>
       </section>
-
-      <section class="section process" id="process">
+      <section class="section" id="process">
         <div class="section__intro reveal">
           <p class="eyebrow">Process</p>
-          <h2>A measured path from raw vision to premium launch.</h2>
+          <h2 class="section-title">
+            A polished route from unclear idea to memorable launch.
+          </h2>
         </div>
         <div class="timeline">
           <div class="timeline__item reveal">
-            <span>Discovery</span>
+            <span class="tag">01</span>
+            <h3>Listen</h3>
             <p>
-              We define the audience, emotional territory, offers, and visual
-              tension.
+              We map goals, audience, offers, voice, constraints, and the
+              emotional territory of the brand.
             </p>
           </div>
           <div class="timeline__item reveal">
-            <span>Art Direction</span>
+            <span class="tag">02</span>
+            <h3>Shape</h3>
             <p>
-              We create the luxury system: typography, palette, motion, imagery,
-              and mood.
+              We define strategy, structure, visual language, copy direction,
+              and experience architecture.
             </p>
           </div>
           <div class="timeline__item reveal">
-            <span>Build</span>
+            <span class="tag">03</span>
+            <h3>Build</h3>
             <p>
-              We craft responsive front-end pages with smooth interactions and
-              polished details.
+              We design, develop, integrate, and refine reusable systems for
+              launch and growth.
             </p>
           </div>
           <div class="timeline__item reveal">
-            <span>Launch</span>
+            <span class="tag">04</span>
+            <h3>Release</h3>
             <p>
-              We refine, test, and prepare the brand world for its first
-              impression.
+              We prepare final assets, QA details, and leave a clear next-step
+              roadmap.
             </p>
           </div>
         </div>
       </section>
-
-      <section class="section testimonials" id="testimonials">
-        <div class="quote glass reveal">
-          <p>
-            “Looped Creative feels like a private design house for ambitious
-            founders—precise, cinematic, and deeply intentional.”
+      <section class="section split" id="black-ink">
+        <div class="reveal">
+          <p class="eyebrow">Second major business</p>
+          <h2 class="section-title">
+            Black Ink Solutions gives ideas permanence.
+          </h2>
+          <p class="lead">
+            An independent publishing house within the Looped ecosystem creating
+            books, journals, workbooks, guided resources, digital editions, and
+            special collections.
           </p>
-          <span>— Studio client preview</span>
+          <div class="actions">
+            <a class="button button--gold" href="black-ink.html"
+              >Enter Black Ink</a
+            >
+          </div>
+        </div>
+        <div class="hero__media marble reveal">
+          <div class="vein-field"></div>
         </div>
       </section>
-
-      <section class="section final-cta" id="contact">
-        <div class="final-cta__panel reveal">
-          <p class="eyebrow">Final CTA</p>
-          <h2>Ready to build a world they cannot ignore?</h2>
-          <a
-            class="button button--gold magnetic"
-            href="mailto:hello@loopedcreative.studio"
-            >hello@loopedcreative.studio</a
+      <section class="section" id="brand-worlds">
+        <div class="section__intro reveal">
+          <p class="eyebrow">Brand experience previews</p>
+          <h2 class="section-title">
+            Immersive landing experiences for every world.
+          </h2>
+        </div>
+        <div class="grid">
+          <a class="card reveal" href="broken-memoirs.html"
+            ><span class="tag">Broken Memoirs</span>
+            <h3>For the words you never sent.</h3>
+            <p>Smoky, fractured, reflective, and deeply human.</p></a
+          ><a class="card reveal" href="velvet-wreckage.html"
+            ><span class="tag">Velvet Wreckage</span>
+            <h3>Softness after impact.</h3>
+            <p>
+              Intimate burgundy literary healing with antique gold detail.
+            </p></a
+          ><a class="card reveal" href="looped-boutique.html"
+            ><span class="tag">Looped Boutique</span>
+            <h3>Editorial retail with soul.</h3>
+            <p>Future-ready for Beacons and Shopify product destinations.</p></a
           >
         </div>
       </section>
+      <section class="section split" id="shop">
+        <div class="hero__media boutique reveal">
+          <div class="vein-field"></div>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">Shop preview</p>
+          <h2 class="section-title">
+            Books, journals, apparel, accessories, gifts, and digital downloads.
+          </h2>
+          <p class="lead">
+            Store buttons are wired through shared configuration placeholders so
+            Beacons and Shopify links can be dropped in later.
+          </p>
+          <div class="actions">
+            <a
+              class="button button--gold"
+              data-store-link="beaconsStorefront"
+              href="#"
+              >Beacons Storefront</a
+            ><a
+              class="button button--ghost"
+              data-store-link="shopifyCollection"
+              href="#"
+              >Shopify Collection</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section" id="contact">
+        <div class="statement reveal">
+          <p class="eyebrow">Project inquiry</p>
+          <h2 class="section-title">
+            Ready to build something people remember?
+          </h2>
+          <div class="actions">
+            <a
+              class="button button--gold"
+              href="mailto:hello@loopedcreative.studio"
+              >Start a Project</a
+            >
+          </div>
+        </div>
+      </section>
     </main>
-
     <footer class="footer">
       <p>
-        © <span id="year"></span> Looped Creative Studio. All rights reserved.
+        © <span id="year"></span> Looped Creative Studio. Part of the Looped
+        ecosystem.
       </p>
-      <div>
-        <a href="#hero">Back to top</a><a href="#services">Services</a
-        ><a href="#worlds">Worlds</a>
+      <div class="footer__links">
+        <a href="index.html">Looped Creative</a
+        ><a href="black-ink.html">Black Ink</a
+        ><a href="broken-memoirs.html">Broken Memoirs</a
+        ><a href="velvet-wreckage.html">Velvet Wreckage</a
+        ><a href="looped-boutique.html">Boutique</a>
       </div>
     </footer>
-
     <script src="js/script.js"></script>
   </body>
 </html>
